@@ -1,5 +1,7 @@
 cooperative, shared goals, empathetic validation, share accurate and truthful information, express affection and vulnerability, mutual support, respect and love
 #
+attention, acknowledgment, inclusion, respect, admiration, and affection
+#
 self-reflect `ping-pong` throw the ball back to the opponent
 #
 crazy `crazy eights` no confidence in your own intuition, memory, or reasoning
