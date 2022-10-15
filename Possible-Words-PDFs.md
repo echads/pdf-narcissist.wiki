@@ -1,5 +1,8 @@
-self-reflect `ping-pong` answer: forgive reason: having a bad day
+self-reflect `ping-pong` throw the ball back to the opponent
 #
+crazy `crazy eights` no confidence in your own intuition, memory, or reasoning
+#
+cut `death by a thousand cuts`
 blame
 #
 shame
@@ -7,3 +10,17 @@ shame
 projection
 #
 denial
+#
+diminish
+#
+humiliate
+#
+inferior
+#
+undermine
+#
+one upmanship
+#
+double standard
+#
+demean
