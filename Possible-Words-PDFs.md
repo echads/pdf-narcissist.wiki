@@ -1,3 +1,5 @@
+cooperative, shared goals, empathetic validation, share accurate and truthful information, express affection and vulnerability, mutual support, respect and love
+#
 self-reflect `ping-pong` throw the ball back to the opponent
 #
 crazy `crazy eights` no confidence in your own intuition, memory, or reasoning
@@ -34,3 +36,13 @@ escape accountability
 distortion
 #
 erode
+#
+dismissal
+#
+backhanded compliments
+#
+"joking" barbs
+#
+veiled threats
+#
+triangulating
