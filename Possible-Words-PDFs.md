@@ -24,3 +24,7 @@ one upmanship
 double standard
 #
 demean
+#
+diversion
+#
+deflect responsibility
