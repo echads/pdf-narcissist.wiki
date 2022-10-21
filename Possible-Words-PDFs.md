@@ -23,7 +23,7 @@ inferior
 #
 undermine
 #
-one upmanship
+one-up
 #
 double standard
 #
@@ -48,3 +48,21 @@ backhanded compliments
 veiled threats
 #
 triangulating
+#
+zero-sum game
+#
+comparing
+#
+bragging
+#
+overtalking
+#
+cheating
+#
+exaggerating
+#
+excluding
+#
+withholding information
+#
+taking credit
